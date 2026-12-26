@@ -1,0 +1,10 @@
+{
+  "chain_id": "pdgx-testnet-1",
+  "token_name": "Programmable Digital Gold",
+  "ticker": "PDG",
+  "grams_per_pdg": 1,
+  "initial_supply_micrograms": 10000000000,
+  "eligible_gold_micrograms": 10000000000,
+  "issuance_enabled": false,
+  "real_gold_connected": false
+}
