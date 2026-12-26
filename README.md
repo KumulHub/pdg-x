@@ -1,5 +1,5 @@
 # PDG-X — Programmable Digital Gold
-
+## This is just a research idea.##
 **Status:** experimental research prototype. **Network:** `pdgx-testnet-1`.
 
 PDG-X explores an independent Layer 1 ledger for representing claims against allocated physical gold. The current code is a local genesis-configuration validator only. It is not a blockchain, does not connect to CometBFT, does not hold gold, and does not issue a public token.
